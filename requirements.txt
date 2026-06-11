@@ -1,0 +1,17 @@
+langgraph==0.2.28
+langchain==0.3.7
+langchain-core==0.3.51
+langchain-openai==0.2.8
+langchain-community==0.3.7
+langchain-text-splitters==0.3.8
+langchain-google-genai==2.0.7
+google-generativeai==0.8.3
+chromadb==0.5.18
+fastapi==0.115.4
+uvicorn==0.32.0
+pdfplumber==0.11.4
+pandas==2.2.3
+python-dotenv==1.0.1
+tiktoken==0.8.0
+pydantic==2.9.2
+python-multipart==0.0.32
